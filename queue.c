@@ -98,7 +98,7 @@ int dequeue(struct Queue *q) {
     int value = q->arr[q->front];
 
     if (q->front == q->rear) {  
-        // Only one element
+        
         q->front = q->rear = -1;
     } else {
         q->front++;
@@ -126,3 +126,4 @@ void display(struct Queue *q) {
         printf("%d ", q->arr[i]);
     printf("\n");
 }
+
